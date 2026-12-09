@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Phi Video Batch 1 Plan</title>
+<meta name="claude:search" content="A proposal page from Founder Funnel for Phi Browser's YouTube channel: the first batch of four video ideas, the three audience pockets they test, the search demand behind them and the roadmap from titles to first edit. Styled like a printed agency proposal on warm paper with red accents, keyword gauges and outlier thumbnails.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a client proposal, matching Founder Funnel's existing proposal pages
+   IDEA the agency's printed batch plan: paper, red rules, mono labels
+   PICTURE the three-tier funnel up top, then the pocket map
+   COLOUR paper #F8F7F3, ink #1A1917, Founder Funnel red #CA433C, black band for the demand table
+   TYPE DM Sans + DM Mono (the house proposal type)
+   LAYOUT single 1080px column; grids collapse to one column on phones */
+:root{color-scheme:light;--red:#CA433C;--red-ink:#C33E37;--red-soft:#F09A93;--ink:#1A1917;--paper:#F8F7F3;--paper-2:#F1EFE9;--dark:#0D0D0D;--line-l:rgba(26,25,23,.13);--line-d:rgba(248,247,243,.15);--mut-l:rgba(26,25,23,.62);--mut-d:rgba(248,247,243,.62);--sans:'DM Sans',system-ui,-apple-system,sans-serif;--mono:'DM Mono',ui-monospace,monospace;--wrap:1080px}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--paper);scroll-padding-top:64px}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.62;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block;border:0}
+a{color:inherit}
+.wrap{width:min(100% - 44px,var(--wrap));margin-inline:auto}
+.sec{padding:clamp(56px,7vw,104px) 0}
+.sec--tint{background:var(--paper-2)}
+.sec--dark{background:var(--dark);color:var(--paper)}
+.sechead{max-width:74ch;margin-bottom:clamp(28px,3.6vw,44px)}
+.eyebrow{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red-ink);margin-bottom:14px}
+.sec--dark .eyebrow{color:var(--red-soft)}
+h1{font-size:clamp(2.2rem,5.4vw,3.7rem);line-height:1.06;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(1.65rem,3.4vw,2.5rem);line-height:1.14;letter-spacing:-.024em;font-weight:700;text-wrap:balance}
+h3{font-size:1.14rem;line-height:1.35;letter-spacing:-.012em;font-weight:500}
+.lede{font-size:clamp(1.02rem,1.5vw,1.16rem);color:var(--mut-l);max-width:62ch;margin-top:16px}
+.k{font-family:var(--mono);font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red-ink);margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.topbar{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line-l);background:rgba(248,247,243,.94);backdrop-filter:saturate(1.6) blur(9px)}
+.topbar__in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:10px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--red);flex:none}
+.topbar__for{color:var(--mut-l)}
+.hero{padding:clamp(52px,7vw,96px) 0 clamp(44px,5vw,72px)}
+.hero h1{max-width:20ch}
+@media (max-width:620px){body{font-size:16px}.topbar__for{display:none}}
+</style>
+<header class="topbar"><div class="wrap topbar__in">
+<span class="brand"><span class="dot"></span>Founder Funnel</span>
+<span class="topbar__for">Prepared for Phi Browser</span>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Phi Browser</p>
+<h1>Video Batch 1 Plan</h1>
+</div></section>
+
+<style>
+.funnel{display:grid;gap:10px;justify-items:center;margin-top:8px}
+.tier{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px clamp(18px,3vw,34px);color:#fff}
+.tier h3{font-size:clamp(1.1rem,2vw,1.35rem);font-weight:700}
+.tier p{font-size:.93rem;color:rgba(255,255,255,.82);margin-top:2px}
+.tier .m{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;text-align:right}
+.t1{width:100%;background:var(--red)}
+.t2{width:80%;background:var(--ink)}
+.t3{width:60%;background:var(--dark)}
+.t2 .m,.t3 .m{color:var(--red-soft)}
+.funnel__end{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut-l);text-align:center;margin-top:12px}
+@media (max-width:860px){.t2{width:90%}.t3{width:80%}}
+@media (max-width:620px){.tier{flex-direction:column;align-items:flex-start;gap:8px}.tier .m{text-align:left}.t2,.t3{width:100%}}
+</style>
+<section class="sec sec--tint"><div class="wrap">
+<div class="sechead">
+<p class="eyebrow">How we think about YouTube</p>
+<h2>Every video has to win three times.</h2>
+</div>
+<div class="funnel">
+<div class="tier t1"><div><h3>1. Topic</h3><p>A subject people already search for.</p></div><span class="m">Search volume</span></div>
+<div class="tier t2"><div><h3>2. Packaging</h3><p>The title and thumbnail earn the click.</p></div><span class="m">Click-through rate</span></div>
+<div class="tier t3"><div><h3>3. Retention</h3><p>The script earns the watch.</p></div><span class="m">View duration</span></div>
+</div>
+<p class="funnel__end">Then the call to action turns watchers into downloads</p>
+</div></section>
+
+<style>
+.pockets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pocket{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line-l);border-top:3px solid var(--red);padding:20px 18px;text-decoration:none;color:var(--ink);transition:border-color .2s}
+.pocket:hover,.pocket:focus-visible{border-color:var(--red)}
+.pocket h3{font-weight:700;font-size:1.08rem;line-height:1.25}
+.pocket p{font-size:.9rem;color:var(--mut-l);margin-top:8px;line-height:1.5}
+.pocket__stat{margin-top:auto;padding-top:18px}
+.pocket__stat b{display:block;font-size:1.9rem;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--red)}
+.pocket__stat span{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut-l);margin-top:6px;line-height:1.5}
+.pmap{margin-top:clamp(40px,5vw,60px);border:1px solid var(--line-l);background:#fff}
+.pmap__head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding:18px 22px;border-bottom:1px solid var(--line-l)}
+.pmap__head b{font-weight:700;font-size:1.05rem}
+.pmap__head span{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--red-ink)}
+.pmap__scroll{overflow-x:auto}
+.pmap__grid{display:grid;grid-template-columns:150px repeat(3,minmax(180px,1fr));min-width:700px}
+.pmap__grid>div{padding:16px 14px;border-bottom:1px solid var(--line-l);border-left:1px solid var(--line-l)}
+.pmap__grid>div.rl{border-left:0;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut-l);line-height:1.5}
+.pmap__grid>div.rl b{display:block;font-family:var(--sans);font-size:.95rem;letter-spacing:0;text-transform:none;color:var(--ink);margin-bottom:4px}
+.pmap__grid>div.ph{font-weight:700;font-size:.95rem;line-height:1.25}
+.pmap__grid>div.ph i{display:block;font-style:normal;font-family:var(--mono);font-weight:400;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red-ink);margin-bottom:6px}
+.pmap__grid>div.win{background:rgba(202,67,60,.06)}
+.pmap__grid>div.last{border-bottom:0}
+.pc{display:block;font-size:.8rem;line-height:1.35;padding:7px 9px;border:1px solid var(--line-l);background:var(--paper);margin-bottom:6px}
+.pc:last-child{margin-bottom:0}
+.pc b{font-family:var(--mono);font-weight:500;font-size:.62rem;letter-spacing:.08em;color:var(--red-ink);margin-right:6px}
+.pc--new{border-color:var(--red);background:#fff}
+.pc--quiet{color:var(--mut-l);border-style:dashed;background:transparent}
+.bar{height:8px;background:rgba(26,25,23,.08);margin:8px 0 6px}
+.bar em{display:block;height:100%;background:rgba(26,25,23,.35)}
+.win .bar em{background:var(--red)}
+.bar+span{font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;color:var(--mut-l)}
+.win .bar+span{color:var(--red-ink);font-weight:500}
+@media (max-width:860px){.pockets{grid-template-columns:1fr}}
+@media (max-width:640px){.pmap__grid{grid-template-columns:104px repeat(3,minmax(160px,1fr));min-width:584px}}
+</style>
+<section class="sec"><div class="wrap">
+<div class="sechead">
+<p class="eyebrow">What we test in December</p>
+<h2>Three pockets. We see which one breaks, then make more of it.</h2>
+<p class="lede">Each video tests a different audience. January doubles down on the winner.</p>
+</div>
+<div class="pockets">
+<a class="pocket" href="#video-01"><span class="k">Pocket 01 · Videos 01, 02</span><h3>Arc refugees</h3><p>Where do Arc users go before it shuts down on December 22?</p><div class="pocket__stat"><b>70x</b><span>Breaking now: Why Arc failed and what I’m using now</span></div></a>
+<a class="pocket" href="#video-03"><span class="k">Pocket 02 · Video 03</span><h3>Browser shoppers</h3><p>What should a good browser do in 2027?</p><div class="pocket__stat"><b>198x</b><span>Breaking now: This will be your NEW favourite browser</span></div></a>
+<a class="pocket" href="#video-04"><span class="k">Pocket 03 · Video 04</span><h3>The browser business</h3><p>Why is everyone suddenly building a browser?</p><div class="pocket__stat"><b>176x</b><span>Breaking now, in retail: Why Are There So Many Mattress Stores?</span></div></a>
+</div>
+
+<div class="pmap">
+<div class="pmap__head"><b>How a pocket wins</b><span>Example</span></div>
+<div class="pmap__scroll"><div class="pmap__grid">
+<div class="rl"></div>
+<div class="ph"><i>Pocket 01</i>Arc refugees</div>
+<div class="ph"><i>Pocket 02</i>Browser shoppers</div>
+<div class="ph win"><i>Pocket 03</i>The browser business</div>
+
+<div class="rl"><b>Batch 1</b>December · test</div>
+<div><span class="pc"><b>01</b>Leave Arc without losing anything</span><span class="pc"><b>02</b>Why Arc failed</span></div>
+<div><span class="pc"><b>03</b>5 features the best browser has</span></div>
+<div class="win"><span class="pc"><b>04</b>Why so many browsers?</span></div>
+
+<div class="rl"><b>The read</b>Views vs channel average</div>
+<div><div class="bar"><em style="width:33%"></em></div><span>2x</span></div>
+<div><div class="bar"><em style="width:25%"></em></div><span>1.5x</span></div>
+<div class="win"><div class="bar"><em style="width:100%"></em></div><span>6x · breaks</span></div>
+
+<div class="rl last"><b>Batch 2</b>January · double down</div>
+<div class="last"><span class="pc pc--quiet">Keeps earning from search after December 22</span></div>
+<div class="last"><span class="pc pc--quiet">One more test video</span></div>
+<div class="last win"><span class="pc pc--new">Why Google Pays Apple $20 Billion a Year</span><span class="pc pc--new">Every Browser Is Secretly Chrome</span><span class="pc pc--new">How Free Browsers Actually Make Money</span></div>
+</div></div>
+</div>
+</div></section>
+
+<style>
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th{text-align:left;font-family:var(--mono);font-weight:400;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;padding:0 14px 12px 0;border-bottom:1px solid var(--line-d);color:var(--mut-d);white-space:nowrap}
+td{padding:14px 14px 14px 0;border-bottom:1px solid var(--line-d);vertical-align:top;color:rgba(248,247,243,.9)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.up{color:var(--red-soft);font-weight:700}
+.note{margin-top:18px;font-size:.85rem;color:var(--mut-d)}
+@media (max-width:620px){table{font-size:.85rem}th,td{padding-right:10px}}
+</style>
+<section class="sec sec--dark"><div class="wrap">
+<div class="sechead">
+<p class="eyebrow">The demand</p>
+<h2>The searches are already there.</h2>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Search term</th><th class="num">Monthly searches</th><th class="num">Competition</th><th class="num">Trend</th><th class="num">Video</th></tr></thead>
+<tbody>
+<tr><td>best browser</td><td class="num">637,788</td><td class="num">42</td><td class="num"></td><td class="num">03, 04</td></tr>
+<tr><td>chromium</td><td class="num">161,607</td><td class="num">47</td><td class="num up">+96%</td><td class="num">04</td></tr>
+<tr><td>arc browser</td><td class="num">135,037</td><td class="num">34</td><td class="num"></td><td class="num">01, 02</td></tr>
+<tr><td>arc alternative</td><td class="num">45,370</td><td class="num">29</td><td class="num up">+47%</td><td class="num">01</td></tr>
+<tr><td>arc browser alternative</td><td class="num">36,398</td><td class="num">23</td><td class="num"></td><td class="num">01</td></tr>
+<tr><td>best browser for mac</td><td class="num">25,672</td><td class="num">34</td><td class="num"></td><td class="num">03</td></tr>
+<tr><td>the browser company</td><td class="num">22,834</td><td class="num">25</td><td class="num"></td><td class="num">02</td></tr>
+<tr><td>every web browser explained</td><td class="num">18,540</td><td class="num">32</td><td class="num up">+44%</td><td class="num">04</td></tr>
+<tr><td>best browser for mac 2026</td><td class="num">9,111</td><td class="num">31</td><td class="num up">+107%</td><td class="num">03</td></tr>
+<tr><td>best arc browser alternatives</td><td class="num">7,677</td><td class="num">26</td><td class="num up">+106%</td><td class="num">01</td></tr>
+<tr><td>arc browser is dead</td><td class="num">4,283</td><td class="num">35</td><td class="num"></td><td class="num">02</td></tr>
+</tbody></table></div>
+<p class="note">Estimated monthly YouTube searches. Competition runs 0 to 100, lower is easier. Trend shown where demand is growing. Source: vidIQ, December 2026.</p>
+</div></section>
+
+<style>
+.vids{display:grid;gap:clamp(24px,3vw,36px)}
+.vid{background:#fff;border:1px solid var(--line-l);border-top:3px solid var(--red);padding:clamp(22px,3.4vw,40px);scroll-margin-top:72px}
+.vid__idx{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red-ink)}
+.vid h3{font-size:clamp(1.45rem,3vw,2.1rem);font-weight:700;letter-spacing:-.024em;line-height:1.15;margin-top:12px;text-wrap:balance}
+.sub{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut-l);margin:28px 0 14px;padding-top:22px;border-top:1px solid var(--line-l)}
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
+.why div{border-left:3px solid var(--red);padding:2px 0 2px 16px;font-size:.98rem;line-height:1.55}
+.fmt{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-left:3px solid var(--red);padding:10px 0 10px 14px;margin-bottom:16px}
+.fmt b{font-size:1.05rem;font-weight:700}
+.fmt span{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut-l)}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.shot{border:1px solid var(--line-l);background:var(--paper)}
+.shot img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.shot figcaption{padding:11px 12px 13px;font-size:.82rem;line-height:1.45;color:var(--mut-l)}
+.shot figcaption b{display:block;font-family:var(--mono);font-weight:500;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--red-ink);margin-bottom:5px}
+.kws{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.kw{display:grid;grid-template-columns:128px minmax(0,1fr);gap:20px;align-items:center;border:1px solid var(--line-l);background:var(--paper);padding:18px 20px}
+.kw__g{position:relative;text-align:center}
+.kw__g svg{width:128px;height:72px}
+.kw__g b{position:absolute;left:0;right:0;top:30px;font-size:1.6rem;font-weight:700;letter-spacing:-.03em;line-height:1}
+.kw__g span{display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut-l);margin-top:2px}
+.kw__t{font-weight:700}
+.kw__s{font-size:.9rem;color:var(--mut-l);margin:2px 0 10px}
+.kw__s b{color:var(--ink)}
+.meter{display:grid;grid-template-columns:92px minmax(0,1fr) 28px;gap:10px;align-items:center;margin-top:6px}
+.meter span{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut-l)}
+.meter i{height:6px;background:rgba(26,25,23,.08);display:block}
+.meter em{display:block;height:100%;background:var(--red)}
+.meter--c em{background:var(--ink)}
+.meter b{font-family:var(--mono);font-weight:500;font-size:.78rem;text-align:right}
+@media (max-width:860px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.kws{grid-template-columns:1fr}}
+@media (max-width:620px){.why{grid-template-columns:1fr}.kw{grid-template-columns:1fr;justify-items:start}.kw__b{width:100%}}
+</style>
+<section class="sec sec--tint"><div class="wrap">
+<div class="sechead">
+<p class="eyebrow">The four ideas</p>
+<h2>One title for each pocket, backed by videos breaking out right now.</h2>
+</div>
+<div class="vids">
+
+<article class="vid" id="video-01">
+<p class="vid__idx">Video 01 · Arc refugees</p>
+<h3>How to Leave Arc Browser Without Losing Anything (Before Dec 22)</h3>
+<p class="sub">Why this title</p>
+<div class="why">
+<div>“Arc alternative” draws about 45K searches a month, up 47%.</div>
+<div>Arc stops working on December 22, so the deadline is built in.</div>
+<div>Phi’s importer moves Spaces and Profiles in minutes. The video shows what to save first.</div>
+<div>Nobody has made the step-by-step version yet.</div>
+</div>
+<p class="sub">Proven formats behind it</p>
+<div class="shots">
+<figure class="shot"><img src="img/q7M72pRqE9w.jpg" alt="I Found the Perfect Mac Browser (It’s Not Arc), 19x its channel’s average, 93.5K views" loading="lazy"><figcaption><b>19x its channel’s average · 93.5K views</b>I Found the Perfect Mac Browser (It’s Not Arc)</figcaption></figure>
+<figure class="shot"><img src="img/63C-ZWOSFZM.jpg" alt="I tested 3 Arc alternatives so you don’t have to, 42x its channel’s average, 5.1K views" loading="lazy"><figcaption><b>42x its channel’s average · 5.1K views</b>I tested 3 Arc alternatives so you don’t have to</figcaption></figure>
+<figure class="shot"><img src="img/eL1FlU0jxXA.jpg" alt="I tried 3 Arc replacements so you don’t have to, 5.9x its channel’s average, 49K views" loading="lazy"><figcaption><b>5.9x its channel’s average · 49K views</b>I tried 3 Arc replacements so you don’t have to</figcaption></figure>
+<figure class="shot"><img src="img/sLrPhHlcuUg.jpg" alt="Can anyone replace Arc?, 3x its channel’s average, 13.4K views" loading="lazy"><figcaption><b>3x its channel’s average · 13.4K views</b>Can anyone replace Arc?</figcaption></figure>
+</div>
+<p class="sub">Search demand</p>
+<div class="kws">
+<div class="kw"><div class="kw__g"><svg viewBox="0 0 128 72" aria-hidden="true"><path d="M10 64 A54 54 0 0 1 118 64" fill="none" stroke="rgba(26,25,23,.1)" stroke-width="9"/><path d="M10 64 A54 54 0 0 1 95.7 20.3" fill="none" stroke="#CA433C" stroke-width="9"/></svg><b>70</b><span>Overall score</span></div>
+<div class="kw__b"><p class="kw__t">“arc alternative”</p><p class="kw__s"><b>45,370</b> searches a month</p>
+<div class="meter"><span>Volume</span><i><em style="width:70%"></em></i><b>70</b></div>
+<div class="meter meter--c"><span>Competition</span><i><em style="width:29%"></em></i><b>29</b></div></div></div>
+<div class="kw"><div class="kw__g"><svg viewBox="0 0 128 72" aria-hidden="true"><path d="M10 64 A54 54 0 0 1 118 64" fill="none" stroke="rgba(26,25,23,.1)" stroke-width="9"/><path d="M10 64 A54 54 0 0 1 98.4 22.4" fill="none" stroke="#CA433C" stroke-width="9"/></svg><b>72</b><span>Overall score</span></div>
+<div class="kw__b"><p class="kw__t">“arc browser alternative”</p><p class="kw__s"><b>36,398</b> searches a month</p>
+<div class="meter"><span>Volume</span><i><em style="width:68%"></em></i><b>68</b></div>
+<div class="meter meter--c"><span>Competition</span><i><em style="width:23%"></em></i><b>23</b></div></div></div>
+</div>
+</article>
+
+<article class="vid" id="video-02">
+<p class="vid__idx">Video 02 · Arc refugees</p>
+<h3>Why Arc Browser Failed and What to Use Now</h3>
+<p class="sub">Why this title</p>
+<div class="why">
+<div>The same shape broke out 70x on a 1.1K-subscriber channel two weeks ago.</div>
+<div>Mike tells it from the inside: Phi faced the same choices and went a different way.</div>
+<div>It ends on how to pick a browser that will still be around next year.</div>
+<div>“Arc browser” is still searched about 135K times a month.</div>
+</div>
+<p class="sub">Proven formats behind it</p>
+<div class="shots">
+<figure class="shot"><img src="img/5mv-R_vcmNU.jpg" alt="Why Arc failed and what I’m using now, 70x its channel’s average, 31.2K views" loading="lazy"><figcaption><b>70x its channel’s average · 31.2K views</b>Why Arc failed and what I’m using now</figcaption></figure>
+<figure class="shot"><img src="img/w151NfXDNT4.jpg" alt="5 Reasons Why I Chose Dia as my Default Browser, 13x its channel’s average, 20K views" loading="lazy"><figcaption><b>13x its channel’s average · 20K views</b>5 Reasons Why I Chose Dia as my Default Browser</figcaption></figure>
+<figure class="shot"><img src="img/lp8x8tuZXs.jpg" alt="Why It’s Almost Impossible to Build a New Browser, 3x its channel’s average, 1.4K views" loading="lazy"><figcaption><b>3x its channel’s average · 1.4K views</b>Why It’s Almost Impossible to Build a New Browser</figcaption></figure>
+<figure class="shot"><img src="img/v0hg84vhZKE.jpg" alt="Arc is Dead. So I Tried the Next Best Thing, 1.3x its channel’s average, 281.5K views" loading="lazy"><figcaption><b>1.3x its channel’s average · 281.5K views</b>Arc is Dead. So I Tried the Next Best Thing</figcaption></figure>
+</div>
+<p class="sub">Search demand</p>
+<div class="kws">
+<div class="kw"><div class="kw__g"><svg viewBox="0 0 128 72" aria-hidden="true"><path d="M10 64 A54 54 0 0 1 118 64" fill="none" stroke="rgba(26,25,23,.1)" stroke-width="9"/><path d="M10 64 A54 54 0 0 1 98.4 22.4" fill="none" stroke="#CA433C" stroke-width="9"/></svg><b>72</b><span>Overall score</span></div>
+<div class="kw__b"><p class="kw__t">“arc browser”</p><p class="kw__s"><b>135,037</b> searches a month</p>
+<div class="meter"><span>Volume</span><i><em style="width:77%"></em></i><b>77</b></div>
+<div class="meter meter--c"><span>Competition</span><i><em style="width:34%"></em></i><b>34</b></div></div></div>
+<div class="kw"><div class="kw__g"><svg viewBox="0 0 128 72" aria-hidden="true"><path d="M10 64 A54 54 0 0 1 118 64" fill="none" stroke="rgba(26,25,23,.1)" stroke-width="9"/><path d="M10 64 A54 54 0 0 1 94.4 19.3" fill="none" stroke="#CA433C" stroke-width="9"/></svg><b>69</b><span>Overall score</span></div>
+<div class="kw__b"><p class="kw__t">“the browser company”</p><p class="kw__s"><b>22,834</b> searches a month</p>
+<div class="meter"><span>Volume</span><i><em style="width:65%"></em></i><b>65</b></div>
+<div class="meter meter--c"><span>Competition</span><i><em style="width:25%"></em></i><b>25</b></div></div></div>
+</div>
+</article>
+
+<article class="vid" id="video-03">
+<p class="vid__idx">Video 03 · Browser shoppers</p>
+<h3>The Best Browser Has These 5 Features (Most Don’t)</h3>
+<p class="sub">Why this title</p>
+<div class="why">
+<div>“Best browser” draws about 638K searches a month. “Best browser for mac” is up 107%.</div>
+<div>Five features shown live, each one already in Phi.</div>
+<div>A guide, not an ad: each feature names who else has it.</div>
+<div>It reaches anyone choosing a browser, Arc user or not.</div>
+</div>
+<p class="sub">Proven formats behind it</p>
+<div class="shots">
+<figure class="shot"><img src="img/JoIGne3SQkw.jpg" alt="This will be your NEW favourite browser, 198x its channel’s average, 134.7K views" loading="lazy"><figcaption><b>198x its channel’s average · 134.7K views</b>This will be your NEW favourite browser</figcaption></figure>
+<figure class="shot"><img src="img/iMj_Rr370e8.jpg" alt="How to Enable/Disable Google Chrome Vertical Tabs, 12x its channel’s average, 27.9K views" loading="lazy"><figcaption><b>12x its channel’s average · 27.9K views</b>How to Enable/Disable Google Chrome Vertical Tabs</figcaption></figure>
+<figure class="shot"><img src="img/NiPDCmpLn-k.jpg" alt="15 Mac Apps I Can’t Live Without (Most Are FREE!), 7.2x its channel’s average, 19.3K views" loading="lazy"><figcaption><b>7.2x its channel’s average · 19.3K views</b>15 Mac Apps I Can’t Live Without (Most Are FREE!)</figcaption></figure>
+<figure class="shot"><img src="img/CmQr-APmFyg.jpg" alt="7 Safari Features NO ONE Told You About, 4x its channel’s average, 12.5K views" loading="lazy"><figcaption><b>4x its channel’s average · 12.5K views</b>7 Safari Features NO ONE Told You About</figcaption></figure>
+</div>
+<p class="sub">Search demand</p>
+<div class="kws">
+<div class="kw"><div class="kw__g"><svg viewBox="0 0 128 72" aria-hidden="true"><path d="M10 64 A54 54 0 0 1 118 64" fill="none" stroke="rgba(26,25,23,.1)" stroke-width="9"/><path d="M10 64 A54 54 0 0 1 102.2 25.8" fill="none" stroke="#CA433C" stroke-width="9"/></svg><b>75</b><span>Overall score</span></div>
+<div class="kw__b"><p class="kw__t">“best browser”</p><p class="kw__s"><b>637,788</b> searches a month</p>
+<div class="meter"><span>Volume</span><i><em style="width:87%"></em></i><b>87</b></div>
+<div class="meter meter--c"><span>Competition</span><i><em style="width:42%"></em></i><b>42</b></div></div></div>
+<div class="kw"><div class="kw__g"><svg viewBox="0 0 128 72" aria-hidden="true"><path d="M10 64 A54 54 0 0 1 118 64" fill="none" stroke="rgba(26,25,23,.1)" stroke-width="9"/><path d="M10 64 A54 54 0 0 1 90.0 16.7" fill="none" stroke="#CA433C" stroke-width="9"/></svg><b>66</b><span>Overall score</span></div>
+<div class="kw__b"><p class="kw__t">“best browser for mac”</p><p class="kw__s"><b>25,672</b> searches a month</p>
+<div class="meter"><span>Volume</span><i><em style="width:66%"></em></i><b>66</b></div>
+<div class="meter meter--c"><span>Competition</span><i><em style="width:34%"></em></i><b>34</b></div></div></div>
+</div>
+</article>
+
+<article class="vid" id="video-04">
+<p class="vid__idx">Video 04 · The browser business · Borrowed format</p>
+<h3>Why Are There Suddenly So Many Browsers? (and how to pick the right one)</h3>
+<p class="sub">Why this title</p>
+<div class="why">
+<div>Google pays Apple about $20 billion a year to be Safari’s default search. Most people have never heard that.</div>
+<div>It covers the money, the billion-dollar bids for browsers and the flood of Arc look-alikes.</div>
+<div>The bracket gives viewers a takeaway: a short checklist for choosing.</div>
+<div>Top of funnel: made for people who have never thought about browsers.</div>
+</div>
+<p class="sub">Format borrowed from other niches</p>
+<p class="fmt"><b>Why are there so many [X]?</b><span>Proven in retail, hardware and crafts</span></p>
+<div class="shots">
+<figure class="shot"><img src="img/oedB4xlRTXQ.jpg" alt="Why Are There So Many Mattress Stores?, 176x its channel’s average, 33.9K views" loading="lazy"><figcaption><b>Retail · 176x · 33.9K views</b>Why Are There So Many Mattress Stores?</figcaption></figure>
+<figure class="shot"><img src="img/DlDrWaGV8-s.jpg" alt="Why Are There SO Many Different Screw Heads?, 40x its channel’s average, 20.8K views" loading="lazy"><figcaption><b>Hardware · 40x · 20.8K views</b>Why Are There SO Many Different Screw Heads?</figcaption></figure>
+<figure class="shot"><img src="img/NmjSAwQ4Uyc.jpg" alt="Where Have All the Fabric Shops Gone?, 40x its channel’s average, 179.1K views" loading="lazy"><figcaption><b>Crafts · 40x · 179.1K views</b>Where Have All the Fabric Shops Gone?</figcaption></figure>
+<figure class="shot"><img src="img/wfqTE1ByX8w.jpg" alt="How Are There So Many Vape Shops In Britain?, 8.3x its channel’s average, 149.3K views" loading="lazy"><figcaption><b>Retail · 8.3x · 149.3K views</b>How Are There So Many Vape Shops In Britain?</figcaption></figure>
+</div>
+<p class="sub">Search demand</p>
+<div class="kws">
+<div class="kw"><div class="kw__g"><svg viewBox="0 0 128 72" aria-hidden="true"><path d="M10 64 A54 54 0 0 1 118 64" fill="none" stroke="rgba(26,25,23,.1)" stroke-width="9"/><path d="M10 64 A54 54 0 0 1 92.9 18.4" fill="none" stroke="#CA433C" stroke-width="9"/></svg><b>68</b><span>Overall score</span></div>
+<div class="kw__b"><p class="kw__t">“chromium”</p><p class="kw__s"><b>161,607</b> searches a month, up 96%</p>
+<div class="meter"><span>Volume</span><i><em style="width:78%"></em></i><b>78</b></div>
+<div class="meter meter--c"><span>Competition</span><i><em style="width:47%"></em></i><b>47</b></div></div></div>
+<div class="kw"><div class="kw__g"><svg viewBox="0 0 128 72" aria-hidden="true"><path d="M10 64 A54 54 0 0 1 118 64" fill="none" stroke="rgba(26,25,23,.1)" stroke-width="9"/><path d="M10 64 A54 54 0 0 1 90.0 16.7" fill="none" stroke="#CA433C" stroke-width="9"/></svg><b>66</b><span>Overall score</span></div>
+<div class="kw__b"><p class="kw__t">“every web browser explained”</p><p class="kw__s"><b>18,540</b> searches a month, up 44%</p>
+<div class="meter"><span>Volume</span><i><em style="width:64%"></em></i><b>64</b></div>
+<div class="meter meter--c"><span>Competition</span><i><em style="width:32%"></em></i><b>32</b></div></div></div>
+</div>
+</article>
+
+</div>
+</div></section>
+
+<style>
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.steps li{border-top:3px solid var(--red);padding-top:16px;font-size:.95rem;line-height:1.55;color:var(--mut-l)}
+.steps .n{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;color:var(--red-ink);margin-bottom:8px}
+.steps b{display:block;color:var(--ink);margin-bottom:4px}
+.foot{border-top:1px solid var(--line-l);padding:26px 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut-l)}
+.foot__in{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.fflogo{width:160px;height:auto}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.steps{grid-template-columns:1fr}.fflogo{width:130px}}
+</style>
+<section class="sec"><div class="wrap">
+<div class="sechead">
+<p class="eyebrow">Roadmap</p>
+<h2>From title to first edit.</h2>
+</div>
+<ol class="steps">
+<li><span class="n">01</span><b>Titles approved.</b>You pick the final titles from the four above.</li>
+<li><span class="n">02</span><b>Voice notes per idea.</b>5 to 15 minutes each: what you’d show and what viewers should walk away with.</li>
+<li><span class="n">03</span><b>Script handoff.</b>Hooks word for word, the rest as cues so Mike speaks in his own words.</li>
+<li><span class="n">04</span><b>Recording session.</b>Two videos per session. Johnny joins live on Google Meet.</li>
+<li><span class="n">05</span><b>First edit.</b>Back in 48 to 72 hours. Your notes set the channel’s style.</li>
+</ol>
+</div></section>
+
+<footer class="foot"><div class="wrap foot__in"><img class="fflogo" src="img/ff-logo.png" alt="Founder Funnel"><span>Prepared for Mike and Alpha, Phi Browser</span></div></footer>
+
+</body>
+</html>
